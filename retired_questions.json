@@ -1270,5 +1270,46 @@
       }
     ],
     "url": "https://rulesguru.org/?5954RGBwnIIIm4TK39tkGG"
+  },
+  {
+    "retiredReason": "Unsettled: whether a resolution-time \"you may discard. If you do\" cost (118.12) is also an effect that Library of Leng applies to. The key's \"it's an effect as well\" has no CR text behind it, and Library of Leng's ruling says costs aren't effects. Haiku's literal reading is defensible.",
+    "retiredIn": "2026-11 full-bank review",
+    "id": 713,
+    "level": "3",
+    "tags": [
+      "Costs",
+      "Resolving objects",
+      "Zone-changes",
+      "Libraries"
+    ],
+    "questionSimple": "Ariel controls Library of Leng and is discarding a card due to Hazoret's Monument's ability. Can they put the discarded card on top of their library? If so, what happens?",
+    "answerSimple": "Yes. Discarding a cost to the ability is a cost [118.12], but that doesn't stop it from being an effect as well. Library of Leng only changes where the card moves to, not that it was discarded, so the cost was paid and the remainder of Hazoret's Monument's ability will resolve as normal.",
+    "citedRules": [
+      "609.1",
+      "118.12"
+    ],
+    "includedCards": [
+      {
+        "name": "Library of Leng",
+        "type": "Artifact",
+        "manaCost": "{1}",
+        "rulesText": "You have no maximum hand size.\nIf an effect causes you to discard a card, discard it, but you may put it on top of your library instead of into your graveyard.",
+        "power": null,
+        "toughness": null,
+        "loyalty": null,
+        "keywords": []
+      },
+      {
+        "name": "Hazoret's Monument",
+        "type": "Legendary Artifact",
+        "manaCost": "{3}",
+        "rulesText": "Red creature spells you cast cost {1} less to cast.\nWhenever you cast a creature spell, you may discard a card. If you do, draw a card.",
+        "power": null,
+        "toughness": null,
+        "loyalty": null,
+        "keywords": []
+      }
+    ],
+    "url": "https://rulesguru.org/?713RGBwnIII1WwEDmGG"
   }
 ]
